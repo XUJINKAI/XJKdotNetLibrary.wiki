@@ -12,7 +12,9 @@ GET, POST, RPC Base, GoogleAnalyticsApi
 
 ## AOP
 
-DispatchProxy, Proxy Interface, Intercept Method, RPC
+DispatchProxy, Proxy Method, Intercept Method, RPC
+
+https://github.com/XUJINKAI/XJKdotNetLibrary/wiki/AOP
 
 # .net framework
 
